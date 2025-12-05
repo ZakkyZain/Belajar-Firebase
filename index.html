@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <title>Tugas Firebase NoSQL</title>
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.firebase.com/libs/firebaseui/4.0.0/firebaseui.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700|Roboto:300,400,700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div id="web">
+      <img
+        src="https://uici.ac.id/wp-content/uploads/2024/02/Latar-belakang-Foto-Peta-Fotografi-Latar-Belakang-Toko-Buku-Perpustakaan-Kosong-Di-Dalam-Ruangan-Dan-Gambar-Untuk-Download-Gratis-Pngtree.jpeg"
+      />
+
+      <h1>Manajemen Buku</h1>
+
+      <hr />
+      <br />
+
+      <h2>Tambah Buku</h2>
+
+      <input id="id_buku" placeholder="ID Buku" />
+      <input id="judul_buku" placeholder="Judul Buku" />
+      <input id="penulis" placeholder="Nama Penulis" />
+      <input id="penerbit" placeholder="Nama Penerbit" />
+      <input id="kategori" placeholder="Kategori Buku" />
+      <input id="tahun_terbit" placeholder="Tahun Terbit" />
+      <input id="harga" placeholder="Harga" />
+      <input id="stok" placeholder="Stok" />
+
+      <button onclick="tambahBuku()">Simpan Buku</button>
+
+      <br /><br />
+      <hr />
+
+      <h3>Data Buku</h3>
+      <div id="output"></div>
+    </div>
+
+    <script type="module" src="index.js"></script>
+  </body>
+</html>
